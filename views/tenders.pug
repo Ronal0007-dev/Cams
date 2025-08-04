@@ -1,0 +1,203 @@
+doctype html
+html(lang='en')
+  head
+    title #{title}
+    meta(charset='utf-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1, shrink-to-fit=no')
+    link(href='https://fonts.googleapis.com/css?family=DM+Sans:300,400,700|Indie+Flower' rel='stylesheet')
+    link(rel='stylesheet' href='fonts/icomoon/style.css')
+    link(rel='stylesheet' href='css/bootstrap.min.css')
+    link(rel='stylesheet' href='css/bootstrap-datepicker.css')
+    link(rel='stylesheet' href='css/jquery.fancybox.min.css')
+    link(rel='stylesheet' href='css/owl.carousel.min.css')
+    link(rel='stylesheet' href='css/owl.theme.default.min.css')
+    link(rel='stylesheet' href='fonts/flaticon/font/flaticon.css')
+    link(rel='stylesheet' href='css/aos.css')
+    // MAIN CSS
+    link(rel='stylesheet' href='css/style.css')
+  body(data-spy='scroll' data-target='.site-navbar-target' data-offset='300')
+    #home-section.site-wrap
+      .site-mobile-menu.site-navbar-target
+        .site-mobile-menu-header
+          .site-mobile-menu-close.mt-3
+            span.icon-close2.js-menu-toggle
+        .site-mobile-menu-body
+      header.site-navbar.site-navbar-target(role='banner')
+        .container.mb-3
+          .d-flex.align-items-center
+            .site-logo.mr-auto
+              a(href='index.html')
+                | Cams
+                span.text-primary .
+            .site-quick-contact.d-none.d-lg-flex.ml-auto
+              .d-flex.site-info.align-items-center.mr-5
+                span.block-icon.mr-3
+                  span.icon-phone.text-yellow
+                span
+                  a(href="tel:+255262323220").text-white
+                    | +255 (26)2323220
+              .d-flex.site-info.align-items-center
+                span.block-icon.mr-3
+                  span.icon-clock-o
+                span
+                  | Monday - Friday 8:00AM - 2:50PM 
+                  br
+                  |  Saturday & Sunday CLOSED
+        .container
+          .menu-wrap.d-flex.align-items-center
+            span.d-inline-block.d-lg-none
+              a.text-black.site-menu-toggle.js-menu-toggle.py-5(href='#')
+                span.icon-menu.h3.text-black
+            nav.site-navigation.text-left.mr-auto.d-none.d-lg-block(role='navigation')
+              ul.site-menu.main-menu.js-clone-nav.mr-auto
+                li
+                  a.nav-link(href='/') Home
+                li
+                  a.nav-link(href='/about') About
+                li
+                  a.nav-link(href='/curriculum') Curriculum
+                li
+                  a.nav-link(href='/gallery') Gallery
+                li
+                  a.nav-link(href='/news_event') News & Events
+                li
+                  a.nav-link(href='/contact') Contact
+                li.active
+                  a.nav-link(href='/jobs') Job & Tender
+                  
+            .top-social.ml-auto
+              a.button.btn.btn-danger(href='https://admissions.dodomacams.org' target="__blank") APPLY NOW
+              //- a(href='#')
+              //-   span.icon-instagram.text-danger
+              //- a(href='#')
+              //-   span.icon-inbox.text-success
+              //- a(href='#')
+              //-   span.icon-google.text-yellow
+      .ftco-blocks-cover-1
+        .site-section-cover.overlay
+          img.img-fluid(src='images/job.jpg' alt='Image')
+      .site-section
+        .container
+            .row.mb-5.justify-content-center
+                h2.text-danger.font-weight-bold.text-center Jobs 
+                  span.text-secondary | Tender
+            .row.justify-content-center
+              .col-md-10
+                .testimonial-3-wrap
+                  .owl-carousel.nonloop-block-13
+                    .testimonial-3.d-flex
+                      .text
+                        h3.Heading Job Announcement
+                        p.position Deadline 30th of June 2023
+                        p
+                          | Qualified candidate are welcome to APPLY
+                        a.button.btn.btn-secondary(href='./docs/Job Ads.pdf' Download) Download Job Description
+                    .testimonial-3.d-flex
+                      .text
+                        h3.Heading Volunteering offer
+                        p.position What we offer to the Volunteers
+                        p
+                          | Download resource file
+                        a.button.btn.btn-secondary(href='./docs/volunteer.jpeg' Download) Download Job Description
+      .site-section
+        .container
+            .row.mb-5.justify-content-center
+                h2.text-danger.font-weight-bold.text-center General 
+                  span.text-secondary | announcements 
+            .row.justify-content-center
+              .col-md-10
+                .testimonial-3-wrap
+                  .owl-carousel.nonloop-block-13
+                    .testimonial-3.d-flex
+                      .text
+                        h3.Heading School Fees Reminder
+                        p.position 15 Oct
+                        p
+                          | The school will closed on December 17, parents / guardians are reminded to pay your children's fees on time.
+                          | thank you and you are welcome
+                    .testimonial-3.d-flex
+                      .text
+                        h3.Heading PTO Meeting
+                        p.position 13 Oct
+                        p
+                          | There will be a parents' session on the date, so parents request to attend.
+                    //- .testimonial-3.d-flex
+                    //-   .text
+                    //-     h3.Heading School Camping
+                    //-     p.position 0700AM
+                    //-     p
+                    //-       | Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam earum libero rem maxime magnam. Similique esse ab earum, autem consectetur.
+
+      
+      footer.site-footer
+        .container
+          .row
+            .col-lg-4
+              h2.footer-heading.mb-3 Short Info
+              p.mb-5
+                | Welcome to CAMS based within the heart of the Tanzanian capital.
+                | Established in 1948, CAMS has always sought to provide students with education of the highest quality.
+                | With a wide variety of interactive learning taking place as well as a thriving extra-curricular life, CAMS is a place that strives towards developing responsible decision makers, critical thinkers.
+                | CAMS follows the British National Curriculum from Key Stages 1-4 and is a registered IGCSE Edexcel center.
+              h2.footer-heading.mb-4 Newsletter
+              form.d-flex(action='#')
+                input.form-control.mr-3(type='text' placeholder='Email')
+                input.btn.btn-primary(type='submit' value='Send')
+            .col-lg-8.ml-auto
+              .row
+                .col-lg-4.ml-auto
+                  h2.footer-heading.mb-4 Important Links
+                  ul.list-unstyled
+                    li
+                      a(href='/history') About Us
+                    li
+                      a(href='#' Download) Time Table 
+                    li
+                      a(href='#' Download) School Calendar
+                    li
+                      a(href='#' Download) Hand Book 
+                    li
+                      a(href='' Download) Fees
+                .col-lg-4
+                  h2.footer-heading.mb-4 Departments
+                  ul.list-unstyled
+                    li
+                      a(href='/administration') Administration
+                    li
+                      a(href='/departsments') Head of Departments
+                    li
+                      a(href='/english') English
+                    li
+                      a(href='/science') Science
+                    li
+                      a(href='/humanities') Humanities
+                    li
+                      a(href='/ict') ICT
+          .row.pt-1.mt-5.text-center
+            .col-md-12
+              .border-top.pt-5
+                p
+                  // Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0.
+                  | Copyright ©
+                  script.
+                    document.write(new Date().getFullYear());
+                  |  All rights reserved | made with 
+                  i.icon-heart.text-danger(aria-hidden='true')
+                  |  by 
+                  a(href='' target='_blank') Canon Andrea Mwaka School - ICT Dept.
+              a(href='mail: info@dodomacams.org') info@dodomacams.org
+                  // Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0.
+    script(src='js/jquery-3.3.1.min.js')
+    script(src='js/jquery-migrate-3.0.0.js')
+    script(src='js/popper.min.js')
+    script(src='js/bootstrap.min.js')
+    script(src='js/owl.carousel.min.js')
+    script(src='js/jquery.sticky.js')
+    script(src='js/jquery.waypoints.min.js')
+    script(src='js/jquery.animateNumber.min.js')
+    script(src='js/jquery.fancybox.min.js')
+    script(src='js/jquery.stellar.min.js')
+    script(src='js/jquery.easing.1.3.js')
+    script(src='js/bootstrap-datepicker.min.js')
+    script(src='js/aos.js')
+    script(src='js/main.js')

@@ -1,0 +1,301 @@
+doctype html
+html(lang='en')
+  head
+    title #{title}
+    meta(charset='utf-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1, shrink-to-fit=no')
+    link(href='https://fonts.googleapis.com/css?family=DM+Sans:300,400,700|Indie+Flower' rel='stylesheet')
+    link(rel='stylesheet' href='fonts/icomoon/style.css')
+    link(rel='stylesheet' href='css/bootstrap.min.css')
+    link(rel='stylesheet' href='css/bootstrap-datepicker.css')
+    link(rel='stylesheet' href='css/jquery.fancybox.min.css')
+    link(rel='stylesheet' href='css/owl.carousel.min.css')
+    link(rel='stylesheet' href='css/owl.theme.default.min.css')
+    link(rel='stylesheet' href='fonts/flaticon/font/flaticon.css')
+    link(rel='stylesheet' href='css/aos.css')
+    // MAIN CSS
+    link(rel='stylesheet' href='css/style.css')
+  body(data-spy='scroll' data-target='.site-navbar-target' data-offset='300')
+    #home-section.site-wrap
+      .site-mobile-menu.site-navbar-target
+        .site-mobile-menu-header
+          .site-mobile-menu-close.mt-3
+            span.icon-close2.js-menu-toggle
+        .site-mobile-menu-body
+      header.site-navbar.site-navbar-target(role='banner')
+        .container.mb-3
+          .marquee
+            div
+              span
+                | ++++ New Jobs Advertisement......................................... click to APPLY
+              // you need the second one - otherwise there is a lot of blank space and it will look odd
+              span
+                a(href="/jobs") APPLY
+          .d-flex.align-items-center
+            .site-logo.mr-auto
+              a(href='index.html')
+                | Cams
+                span.text-primary .
+            .site-quick-contact.d-none.d-lg-flex.ml-auto
+              .d-flex.site-info.align-items-center.mr-5
+                span.block-icon.mr-3
+                  span.icon-phone.text-yellow
+                span
+                  a(href="tel:+255262323220").text-white
+                    | +255 (26)2323220
+              .d-flex.site-info.align-items-center
+                span.block-icon.mr-3
+                  span.icon-clock-o
+                span
+                  | Monday - Friday 8:00AM - 2:50PM 
+                  br
+                  |  Saturday & Sunday CLOSED
+        .container
+          .menu-wrap.d-flex.align-items-center
+            span.d-inline-block.d-lg-none
+              a.text-black.site-menu-toggle.js-menu-toggle.py-5(href='#')
+                span.icon-menu.h3.text-black
+            nav.site-navigation.text-left.mr-auto.d-none.d-lg-block(role='navigation')
+              ul.site-menu.main-menu.js-clone-nav.mr-auto
+                li
+                  a.nav-link(href='/') Home
+                li.active
+                  a.nav-link(href='/about') About
+                li
+                  a.nav-link(href='/curriculum') Curriculum
+                li
+                  a.nav-link(href='/gallery') Gallery
+                li
+                  a.nav-link(href='/news_event') News & Events
+                li
+                  a.nav-link(href='/contact') Contact
+                li
+                  a.nav-link(href='/jobs') Job & Tender
+            .top-social.ml-auto
+              a.button.btn.btn-danger(href='https://admissions.dodomacams.org' target="__blank") APPLY NOW
+      .ftco-blocks-cover-1
+        // data-stellar-background-ratio="0.5" style="background-image: url('images/hero_1.jpg')"
+        .site-section-cover.overlay(data-stellar-background-ratio='0.5' style="background-image: url('images/hero_1.jpg')")
+          .container
+            .row.align-items-center
+              .col-md-5.mt-5.pt-5
+                span.text-cursive.h5.text-red Welcome To Our Website
+                h1.mb-3.font-weight-bold.text-teal About Us
+                p
+                  a.text-white(href='index.html') Home
+                  span.mx-3 /
+                  strong About
+      .site-section
+        .container
+          .row
+            .col-md-6
+              img.img-fluid(src='images/img_1.jpg' alt='Image')
+            .col-md-5.ml-auto.pl-md-5
+              span.text-cursive.h5.text-red About Us
+              h3.text-black Bring Fun Life To Your Kids
+              p
+                span
+                  | Lorem ipsum dolor sit amet, consectetur adipisicing elit. Et harum, magni sequi nostrum maxime enim.
+                span
+                  | Magnam id atque dicta deleniti, ipsam ipsum distinctio. Facilis praesentium voluptatem accusamus, earum veritatis, laudantium.
+              p.mt-5
+                a.btn.btn-warning.py-4.btn-custom-1(href='#') More About Us
+      .site-section.bg-teal
+        .container
+          .row.justify-content-center.text-center.mb-5.section-2-title
+            .col-md-6
+              span.text-cursive.h3.text-red The Team
+              h3.text-white.text-center Meet The Team
+              p.mb-5
+                | Head of Departments, Teachers, Student's organization  
+          .row.align-items-stretch
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.teal
+                img.img-fluid(src='images/person_1.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.yellow
+                img.img-fluid(src='images/person_2.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.red
+                img.img-fluid(src='images/person_3.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.green
+                img.img-fluid(src='images/person_4.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.blue
+                img.img-fluid(src='images/person_5.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.red
+                img.img-fluid(src='images/person_1.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.green
+                img.img-fluid(src='images/person_4.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.blue
+                img.img-fluid(src='images/person_5.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.red
+                img.img-fluid(src='images/person_1.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.green
+                img.img-fluid(src='images/person_4.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.blue
+                img.img-fluid(src='images/person_5.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+            .col-lg-4.col-md-6.mb-5
+              .post-entry-1.h-100.person-1.red
+                img.img-fluid(src='images/person_1.jpg' alt='Image')
+                .post-entry-1-contents
+                  span.meta Founder
+                  h2 James Doe
+                  p Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa, sapiente.
+      .site-section.bg-info
+        .container
+          .row.mb-5
+            .col-12.text-center
+              span.text-cursive.h3.text-red.d-block Event categories 
+              h2.text-white What Is Happening
+          .row
+            .col-lg-4
+              .package.text-center.bg-white
+                span.img-wrap
+                  img.img-fluid(src='images/flaticon/svg/001-jigsaw.svg' alt='Image')
+                h3.text-teal Indoor Games
+                p
+                  | Lorem ipsum dolor sit amet. Consequatur aliquam, fuga maiores amet quo corporis distinctio soluta recusandae?
+                p
+                  a.btn.btn-primary.btn-custom-1.mt-4(href='#') Learn More
+            .col-lg-4
+              .package.text-center.bg-white
+                span.img-wrap
+                  img.img-fluid(src='images/flaticon/svg/002-target.svg' alt='Image')
+                h3.text-success Outdoor Game and Event
+                p
+                  | Lorem ipsum dolor sit amet. Consequatur aliquam, fuga maiores amet quo corporis distinctio soluta recusandae?
+                p
+                  a.btn.btn-warning.btn-custom-1.mt-4(href='#') Learn More
+            .col-lg-4
+              .package.text-center.bg-white
+                span.img-wrap
+                  img.img-fluid(src='images/flaticon/svg/003-mission.svg' alt='Image')
+                h3.text-danger Camping for Kids
+                p
+                  | Lorem ipsum dolor sit amet. Consequatur aliquam, fuga maiores amet quo corporis distinctio soluta recusandae?
+                p
+                  a.btn.btn-success.btn-custom-1.mt-4(href='#') Learn More
+      footer.site-footer
+        .container
+          .row
+            .col-lg-4
+              h2.footer-heading.mb-3 Short Info
+              p.mb-5
+                | Welcome to CAMS based within the heart of the Tanzanian capital.
+                | Established in 1948, CAMS has always sought to provide students with education of the highest quality.
+                | With a wide variety of interactive learning taking place as well as a thriving extra-curricular life, CAMS is a place that strives towards developing responsible decision makers, critical thinkers.
+                | CAMS follows the British National Curriculum from Key Stages 1-4 and is a registered IGCSE Edexcel center.
+              h2.footer-heading.mb-4 Newsletter
+              form.d-flex(action='#')
+                input.form-control.mr-3(type='text' placeholder='Email')
+                input.btn.btn-primary(type='submit' value='Send')
+            .col-lg-8.ml-auto
+              .row
+                .col-lg-4.ml-auto
+                  h2.footer-heading.mb-4 Important Links
+                  ul.list-unstyled
+                    li
+                      a(href='/history') About Us
+                    li
+                      a(href='#' Download) Time Table 
+                    li
+                      a(href='#' Download) School Calendar
+                    li
+                      a(href='#' Download) Hand Book 
+                    li
+                      a(href='' Download) Fees
+                .col-lg-4
+                  h2.footer-heading.mb-4 Departments
+                  ul.list-unstyled
+                    li
+                      a(href='/administration') Administration
+                    li
+                      a(href='/departsments') Head of Departments
+                    li
+                      a(href='/english') English
+                    li
+                      a(href='/science') Science
+                    li
+                      a(href='/humanities') Humanities
+                    li
+                      a(href='/ict') ICT
+          .row.pt-5.mt-5.text-center
+            .col-md-12
+              .border-top.pt-5
+                p
+                  // Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0.
+                  | Copyright ©
+                  script.
+                    document.write(new Date().getFullYear());
+                  |  All rights reserved | made with 
+                  i.icon-heart.text-danger(aria-hidden='true')
+                  |  by 
+                  a(href='' target='_blank') Canon Andrea Mwaka School - ICT Dept.
+              a(href='mail: info@dodomacams.org') info@dodomacams.org
+                  // Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0.
+    script(src='js/jquery-3.3.1.min.js')
+    script(src='js/jquery-migrate-3.0.0.js')
+    script(src='js/popper.min.js')
+    script(src='js/bootstrap.min.js')
+    script(src='js/owl.carousel.min.js')
+    script(src='js/jquery.sticky.js')
+    script(src='js/jquery.waypoints.min.js')
+    script(src='js/jquery.animateNumber.min.js')
+    script(src='js/jquery.fancybox.min.js')
+    script(src='js/jquery.stellar.min.js')
+    script(src='js/jquery.easing.1.3.js')
+    script(src='js/bootstrap-datepicker.min.js')
+    script(src='js/aos.js')
+    script(src='js/main.js')

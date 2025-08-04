@@ -1,0 +1,38 @@
+doctype html
+html
+    head
+        title Admin Panel - Comments
+        link(rel='stylesheet' href='vendors/bootstrap/bootstrap.min.css')
+        link(href='css/admin.css' rel='stylesheet')
+    body
+        header(role='banner')
+            h1 Admin Panel
+            ul.utilities
+                br
+                li.users
+                    a(href='#') 
+                li.logout.warn
+                    a(href='/logout') Log Out
+            nav(role='navigation')
+                ul.main
+                    li.dashboard
+                        a(href='/zanzibar-admin') Dashboard
+                    li.edit
+                        a(href='/list-comments') Comments
+            main(role='main')
+                section.panel.important
+                    h2 Write a post
+                    form(action="/post_comments" method="POST")
+                        .twothirds
+                            | Name:
+                            br
+                            input(type='text' name='title' size='40')
+                            br
+                            br
+                            | Comment:
+                            br
+                            textarea(name='newstext' rows='5' cols='50')
+                            br
+                            div
+                                button.btn.btn-lg.btn-secondary(type='submit') Post
+

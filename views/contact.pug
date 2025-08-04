@@ -1,0 +1,223 @@
+doctype html
+html(lang='en')
+  head
+    title #{title}
+    meta(charset='utf-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1, shrink-to-fit=no')
+    link(href='https://fonts.googleapis.com/css?family=DM+Sans:300,400,700|Indie+Flower' rel='stylesheet')
+    link(rel='stylesheet' href='fonts/icomoon/style.css')
+    link(rel='stylesheet' href='css/bootstrap.min.css')
+    link(rel='stylesheet' href='css/bootstrap-datepicker.css')
+    link(rel='stylesheet' href='css/jquery.fancybox.min.css')
+    link(rel='stylesheet' href='css/owl.carousel.min.css')
+    link(rel='stylesheet' href='css/owl.theme.default.min.css')
+    link(rel='stylesheet' href='fonts/flaticon/font/flaticon.css')
+    link(rel='stylesheet' href='css/aos.css')
+    // MAIN CSS
+    link(rel='stylesheet' href='css/style.css')
+  body(data-spy='scroll' data-target='.site-navbar-target' data-offset='300')
+    #home-section.site-wrap
+      .site-mobile-menu.site-navbar-target
+        .site-mobile-menu-header
+          .site-mobile-menu-close.mt-3
+            span.icon-close2.js-menu-toggle
+        .site-mobile-menu-body
+      header.site-navbar.site-navbar-target(role='banner')
+        .container.mb-3
+          .marquee
+            div
+              span
+                | ++++ New Jobs Advertisement......................................... click to APPLY
+              // you need the second one - otherwise there is a lot of blank space and it will look odd
+              span
+                a(href="/jobs") APPLY
+          .d-flex.align-items-center
+            .site-logo.mr-auto
+              a(href='index.html')
+                | Cams
+                span.text-primary .
+            .site-quick-contact.d-none.d-lg-flex.ml-auto
+              .d-flex.site-info.align-items-center.mr-5
+                span.block-icon.mr-3
+                  span.icon-phone.text-yellow
+                span
+                  a(href="tel:+255262323220").text-white
+                    | +255 (26)2323220
+              .d-flex.site-info.align-items-center
+                span.block-icon.mr-3
+                  span.icon-clock-o
+                span
+                  | Monday - Friday 8:00AM - 2:50PM 
+                  br
+                  |  Saturday & Sunday CLOSED
+        .container
+          .menu-wrap.d-flex.align-items-center
+            span.d-inline-block.d-lg-none
+              a.text-black.site-menu-toggle.js-menu-toggle.py-5(href='#')
+                span.icon-menu.h3.text-black
+            nav.site-navigation.text-left.mr-auto.d-none.d-lg-block(role='navigation')
+              ul.site-menu.main-menu.js-clone-nav.mr-auto
+                li
+                  a.nav-link(href='/') Home
+                li
+                  a.nav-link(href='/about') About
+                li
+                  a.nav-link(href='/curriculum') Curriculum
+                li
+                  a.nav-link(href='/gallery') Gallery
+                li
+                  a.nav-link(href='/news_event') News & Events
+                li.active
+                  a.nav-link(href='/contact') Contact
+                li
+                  a.nav-link(href='/fee') Fee
+                li
+                  a.nav-link(href='/jobs') Job & Tender
+            .top-social.ml-auto
+              a.button.btn.btn-danger(href='https://admissions.dodomacams.org' target="__blank") APPLY NOW
+      .ftco-blocks-cover-1
+        .site-section-cover.overlay(data-stellar-background-ratio='0.5' style="background-image: url('images/hero_1.jpg')")
+          .container
+            .row.align-items-center
+              .col-md-5.mt-5.pt-5
+                span.text-cursive.h5.text-red Contact
+                h1.mb-3.font-weight-bold.text-teal Get In Touch
+                p
+                  a.text-white(href='/') Home
+                  span.mx-3 /
+                  strong Contact
+      #contact-section.site-section.bg-light
+        .container
+          .row.justify-content-center.text-center
+            .col-7.text-center.mb-5
+              h2 Get In Touch Using The Contact Form
+          .row
+            .col-lg-8.mb-5
+              form(action='https://formsubmit.co/kallagiga@gmail.com' method='POST')
+                .form-group.row
+                  .col-md-6.mb-4.mb-lg-0
+                    input.form-control(type='text' placeholder='First name' name='firstName')
+                  .col-md-6
+                    input.form-control(type='text' placeholder='Last name' name='lastName')
+                .form-group.row
+                  .col-md-12
+                    input.form-control(type='email' placeholder='Email address' name='email')
+                .form-group.row
+                  .col-md-12
+                    textarea.form-control(name='subject' id='' placeholder='Write your message.' cols='30' rows='10')
+                .form-group.row
+                  .col-md-6.mr-auto
+                    input.btn.btn-block.btn-primary.text-white.py-3.px-5(type='submit')
+            .col-lg-4.ml-auto
+              .bg-white.p-3.p-md-5
+                h3.text-black.mb-4 Contact Info
+                ul.list-unstyled.footer-link
+                  li.d-block.mb-3
+                    span.d-block.text-black Address:
+                    span Shule Ave (Uzunguni), Dodoma, Tanzania
+                  li.d-block.mb-3
+                    span.d-block.text-black Phone:
+                    span +255 (26) 2323220
+                  li.d-block.mb-3
+                    span.d-block.text-black Email:
+                    span info@dodomacams.org
+      .site-section
+        .container
+          .row.mb-5
+            .col-12.text-center
+              span.text-cursive.h5.text-red.d-block Testimonial
+              h2.text-black What Parent Says About Us
+          .row.justify-content-center
+            .col-md-8
+              .testimonial-3-wrap
+                .owl-carousel.nonloop-block-13
+                  .testimonial-3.d-flex
+                    .text
+                      h3 Joy B. Mukono
+                      p.position Parent
+                      p
+                        | My daughter goes there .... it's a great place for a child's education ... she loves it so do I.
+                  .testimonial-3.d-flex
+                    .text
+                      h3 Unknown
+                      p.position Parent
+                      p
+                        | Good place for students due to cool environments and staff are corparate.
+                  .testimonial-3.d-flex
+                    .text
+                      h3 Pamella Kenyunko
+                      p.position Parent
+                      p
+                        | Love the school, can't wait for my child to go there too.
+      footer.site-footer
+        .container
+          .row
+            .col-lg-4
+              h2.footer-heading.mb-3 Short Info
+              p.mb-5
+                | Welcome to CAMS based within the heart of the Tanzanian capital.
+                | Established in 1948, CAMS has always sought to provide students with education of the highest quality.
+                | With a wide variety of interactive learning taking place as well as a thriving extra-curricular life, CAMS is a place that strives towards developing responsible decision makers, critical thinkers.
+                | CAMS follows the British National Curriculum from Key Stages 1-4 and is a registered IGCSE Edexcel center.
+              h2.footer-heading.mb-4 Newsletter
+              form.d-flex(action='#')
+                input.form-control.mr-3(type='text' placeholder='Email')
+                input.btn.btn-primary(type='submit' value='Send')
+            .col-lg-8.ml-auto
+              .row
+                .col-lg-4.ml-auto
+                  h2.footer-heading.mb-4 Important Links
+                  ul.list-unstyled
+                    li
+                      a(href='/history') About Us
+                    li
+                      a(href='#' Download) Time Table 
+                    li
+                      a(href='#' Download) School Calendar
+                    li
+                      a(href='#' Download) Hand Book 
+                    li
+                      a(href='' Download) Fees
+                .col-lg-4
+                  h2.footer-heading.mb-4 Departments
+                  ul.list-unstyled
+                    li
+                      a(href='/administration') Administration
+                    li
+                      a(href='/departsments') Head of Departments
+                    li
+                      a(href='/english') English
+                    li
+                      a(href='/science') Science
+                    li
+                      a(href='/humanities') Humanities
+                    li
+                      a(href='/ict') ICT
+          .row.pt-5.mt-5.text-center
+            .col-md-12
+              .border-top.pt-5
+                p
+                  // Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0.
+                  | Copyright ©
+                  script.
+                    document.write(new Date().getFullYear());
+                  |  All rights reserved | made with 
+                  i.icon-heart.text-danger(aria-hidden='true')
+                  |  by 
+                  a(href='' target='_blank') Canon Andrea Mwaka School - ICT Dept.
+              a(href='mail: info@dodomacams.org') info@dodomacams.org
+                  // Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0.
+    script(src='js/jquery-3.3.1.min.js')
+    script(src='js/jquery-migrate-3.0.0.js')
+    script(src='js/popper.min.js')
+    script(src='js/bootstrap.min.js')
+    script(src='js/owl.carousel.min.js')
+    script(src='js/jquery.sticky.js')
+    script(src='js/jquery.waypoints.min.js')
+    script(src='js/jquery.animateNumber.min.js')
+    script(src='js/jquery.fancybox.min.js')
+    script(src='js/jquery.stellar.min.js')
+    script(src='js/jquery.easing.1.3.js')
+    script(src='js/bootstrap-datepicker.min.js')
+    script(src='js/aos.js')
+    script(src='js/main.js')
