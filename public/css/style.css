@@ -1174,7 +1174,12 @@ h5,
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(87, 17, 17, 0.3);
+  background-image: url(../images/DSC_0829~2.jpg);
+  opacity: 0.5;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  /*background: rgba(87, 17, 17, 0.3);*/
   z-index: 1;
 }
 
